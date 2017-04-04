@@ -1,0 +1,1 @@
+![Class Diagram](https://github.com/rmedinahu/book-flea-py/blob/master/models.PNG)
